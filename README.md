@@ -20,6 +20,8 @@ Keeps several Upload Labs saves, each tied to its own set of mods, so you never 
 
 A toolkit for Upload Labs modders: a command console, a way to freeze the economy and step through it tick by tick, and an inspector for any placed node.
 
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3782278317)
+
 ## Open source
 
 I contribute to [phonebox](https://github.com/ersinkoc/phonebox), which turns an old Android phone into a desk panel for your computer. Some of my merged work:
