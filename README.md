@@ -12,13 +12,13 @@ In development, no public release yet. [Wiki](https://oppidum-mc.github.io/oppid
 
 ### [SaveManager](https://github.com/vualdirr1/devkit-SaveManager)
 
-Keeps several Upload Labs saves, each tied to its own set of mods, so you never load a save with the wrong mods running. Available in 14 languages.
+Keeps several Upload Labs saves, each tied to its own set of mods, so you never load a save with the wrong mods running. Available in 14 languages. No longer maintained.
 
 [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3778061752)
 
 ### [DevDebug](https://github.com/vualdirr1/vualdirr-DevDebug)
 
-A toolkit for Upload Labs modders: a command console, a way to freeze the economy and step through it tick by tick, and an inspector for any placed node.
+A toolkit for Upload Labs modders: a command console, a way to freeze the economy and step through it tick by tick, and an inspector for any placed node. No longer maintained.
 
 [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3782278317)
 
@@ -45,4 +45,4 @@ Java (Fabric), GDScript (Godot), TypeScript and JavaScript.
 
 ## Contact
 
-For Oppidum, come to the [Discord server](https://discord.gg/d3N2bKPhEV). For my other mods, open an issue on the project's repository.
+For Oppidum, come to the [Discord server](https://discord.gg/d3N2bKPhEV).
