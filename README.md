@@ -6,7 +6,7 @@ I make game mods, mostly for Minecraft and Upload Labs.
 
 ### [Oppidum](https://github.com/oppidum-mc/oppidum-mod)
 
-A Minecraft mod (Fabric 1.21.1) about realistic medieval villages, built for multiplayer. Villagers live and work on their own, take up trades and raise buildings from plans.
+A Minecraft mod (Fabric 1.21.1) where villages live on their own. Found one or join a friend's: its people take up trades, raise buildings from plans and make it grow, level by level. Built for multiplayer.
 
 In development, no public release yet. [Wiki](https://oppidum-mc.github.io/oppidum-mod/) · [Discord](https://discord.gg/d3N2bKPhEV)
 
