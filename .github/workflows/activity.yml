@@ -2,7 +2,8 @@ name: Activity chart
 
 on:
   schedule:
-    - cron: "17 4 * * *"
+    # Monday, in UTC: 7:43 in Paris in winter, 8:43 in summer.
+    - cron: "43 6 * * 1"
   workflow_dispatch:
 
 permissions:
